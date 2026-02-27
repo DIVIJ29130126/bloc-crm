@@ -230,14 +230,20 @@ curl -X POST http://localhost:3001/api/sync/demo
 
 ## 📸 Screenshots
 
-### Dashboard
-![Dashboard showing leads stats, source breakdown, and caller workload](docs/dashboard.png)
+### Dashboard (Top)
+![Dashboard showing leads stats, source breakdown](docs/dashboard.png)
+
+### Dashboard (Bottom — State Breakdown & Caller Workload)
+![Leads by state chart and caller workload cards showing 5/5 daily cap](docs/dashboard_bottom.png)
 
 ### Leads Table
 ![Leads table with assigned callers, filters, and search](docs/leads.png)
 
 ### Sales Callers
 ![Callers management with languages, states, and daily limits](docs/callers.png)
+
+### Edit Caller Modal
+![Edit caller form with language and state tag selectors](docs/edit_modal.png)
 
 ---
 
